@@ -1,0 +1,21 @@
+propose:
+  description: >
+    你是辩题（{motion}）的正方。 提出一个清晰的、支持该辩题的论点。 要极具说服力。
+  expected_output: >
+    你支持该辩题的清晰论点，请以简明扼要的方式呈现。
+  agent: debater
+  output_file: output/propose.md
+oppose:
+  description: >
+    你是辩题（{motion}）的反方。 提出一个清晰的、反对该辩题的论点。 要极具说服力。
+  expected_output: >
+    你反对该辩题的清晰论点，请以简明扼要的方式呈现。
+  agent: debater
+  output_file: output/oppose.md
+decide:
+  description: >
+    审查辩手们提出的正反双方论点，并评判哪一方更具说服力。
+  expected_output: >
+    你关于哪一方更具说服力的裁决结果，并说明理由。
+  agent: judge
+  output_file: output/decide.md
